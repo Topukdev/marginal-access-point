@@ -1,0 +1,153 @@
+#modular-dock-trash,
+#modular-dock-app-taskbar,
+#modular-dock-storage,
+#modular-dock-show-apps {
+    spacing: 4px;
+}
+
+.modular-dock-module {
+    spacing: 5px;
+    padding: 7px 9px;
+    border-radius: 18px;
+    background-color: rgba(24, 24, 28, 0.88);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.30);
+}
+
+.modular-dock-item {
+    /* alt boşluk: 2 + noktalar (2 + 4) = 8px, yükseklik değişmez */
+    padding: 8px 8px 2px 8px;
+    border-radius: 12px;
+    background-color: transparent;
+    transition-duration: 180ms;
+}
+
+.modular-dock-item:hover,
+.modular-dock-item:focus {
+    background-color: rgba(255, 255, 255, 0.13);
+}
+
+.modular-dock-apps,
+.modular-dock-storage {
+    spacing: 4px;
+}
+
+.modular-dock-item.focused {
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+.modular-dock-dots {
+    height: 4px;
+    margin-top: 2px;
+    spacing: 3px;
+}
+
+.modular-dock-dot {
+    height: 4px;
+    border-radius: 2px;
+    background-color: rgba(255, 255, 255, 0.55);
+    transition-duration: 180ms;
+}
+
+.modular-dock-dot.focused {
+    background-color: -st-accent-color;
+}
+
+.modular-dock-separator {
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+/* Erişim Noktası'nı Daralt */
+.modular-dock-module.narrow {
+    padding: 3px 5px;
+    spacing: 2px;
+    border-radius: 14px;
+}
+
+.modular-dock-module.narrow .modular-dock-item {
+    padding: 5px 5px 0 5px;
+    border-radius: 10px;
+}
+
+.modular-dock-badge {
+    background-color: #e01b24;
+    color: #ffffff;
+    border-radius: 999px;
+    min-width: 11px;
+    padding: 2px 5px;
+    font-size: 9.5pt;
+    font-weight: bold;
+    text-align: center;
+}
+
+.modular-dock-previews {
+    background-color: rgba(24, 24, 28, 0.95);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 16px;
+    padding: 6px;
+    spacing: 4px;
+    color: #ffffff;
+}
+
+.modular-dock-preview {
+    border-radius: 10px;
+    padding: 6px;
+}
+
+.modular-dock-preview:hover,
+.modular-dock-preview:focus {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.modular-dock-item.drop-target {
+    background-color: rgba(255, 255, 255, 0.22);
+}
+
+.modular-dock-preview-close {
+    background-color: rgba(0, 0, 0, 0.7);
+    border-radius: 999px;
+    padding: 4px;
+    margin: 4px;
+}
+
+.modular-dock-preview-close:hover {
+    background-color: #e01b24;
+}
+
+.modular-dock-progress {
+    background-color: rgba(255, 255, 255, 0.25);
+    border-radius: 2px;
+}
+
+.modular-dock-progress-fill {
+    background-color: #ffffff;
+    border-radius: 2px;
+}
+
+.modular-dock-strip {
+    spacing: 4px;
+}
+
+.modular-dock-module.narrow .modular-dock-strip {
+    spacing: 2px;
+}
+
+.modular-dock-arrow {
+    padding: 8px 2px;
+    border-radius: 8px;
+    color: #ffffff;
+}
+
+.modular-dock-arrow:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* Dikkat isteyen uygulama: GNOME'un vurgu renginde yumuşak nabız */
+.modular-dock-item.urgent {
+    background-color: transparent;
+    transition-duration: 700ms;
+}
+
+.modular-dock-item.urgent.urgent-on {
+    background-color: -st-accent-color;
+}

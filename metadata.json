@@ -1,0 +1,11 @@
+{
+  "uuid": "modular-dock@topukdev.github.io",
+  "name": "Marginal Access Point",
+  "description": "Four independent access modules with per-module intelligent autohide.",
+  "version": 2,
+  "shell-version": [
+    "50"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.modular-dock",
+  "gettext-domain": "modular-dock@topukdev.github.io"
+}

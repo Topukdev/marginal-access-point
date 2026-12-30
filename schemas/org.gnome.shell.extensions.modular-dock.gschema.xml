@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.modular-dock" path="/org/gnome/shell/extensions/modular-dock/">
+    <key name="background-opacity" type="d">
+      <range min="0.5" max="1.0"/>
+      <default>0.88</default>
+      <summary>Module background opacity</summary>
+    </key>
+    <key name="icon-size" type="i">
+      <range min="24" max="64"/>
+      <default>32</default>
+      <summary>Icon size</summary>
+    </key>
+    <key name="autohide" type="b">
+      <default>true</default>
+      <summary>Hide when a window overlaps</summary>
+    </key>
+    <key name="swap-corners" type="b">
+      <default>false</default>
+      <summary>Swap the Show Apps and Trash modules</summary>
+    </key>
+    <key name="isolate-workspaces" type="b">
+      <default>false</default>
+      <summary>Show running indicators only for the current workspace</summary>
+    </key>
+    <key name="show-network-mounts" type="b">
+      <default>true</default>
+      <summary>Show network locations in the disks module</summary>
+    </key>
+    <key name="panel-mode" type="b">
+      <default>false</default>
+      <summary>Merge the modules into an edge-to-edge panel</summary>
+    </key>
+    <key name="narrow" type="b">
+      <default>false</default>
+      <summary>Narrow the Access Point</summary>
+    </key>
+    <key name="scroll-workspaces" type="b">
+      <default>true</default>
+      <summary>Switch Between Workspaces</summary>
+    </key>
+    <key name="all-monitors" type="b">
+      <default>false</default>
+      <summary>Show the dock on all displays</summary>
+    </key>
+  </schema>
+</schemalist>
