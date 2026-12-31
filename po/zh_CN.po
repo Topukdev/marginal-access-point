@@ -1,0 +1,116 @@
+msgid ""
+msgstr ""
+"Language: zh_CN\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Marginal Access Point"
+msgstr "Marginal 访问点"
+
+msgid "Four independent access modules with per-module intelligent autohide."
+msgstr "四个独立的访问模块，每个模块均可智能自动隐藏。"
+
+msgid "Background opacity"
+msgstr "背景不透明度"
+
+msgid "Icon size"
+msgstr "图标大小"
+
+msgid "Autohide"
+msgstr "自动隐藏"
+
+msgid "Hide a module when a window overlaps it"
+msgstr "当窗口遮挡模块时将其隐藏"
+
+msgid "Trash"
+msgstr "回收站"
+
+msgid "Show Apps"
+msgstr "显示应用"
+
+msgid "Pin to the Access Point"
+msgstr "固定到访问点"
+
+msgid "Unpin from the Access Point"
+msgstr "从访问点取消固定"
+
+msgid "%s has been pinned to the Access Point."
+msgstr "%s 已固定到访问点。"
+
+msgid "%s has been unpinned from the Access Point."
+msgstr "%s 已从访问点取消固定。"
+
+msgid "Swap corner modules"
+msgstr "交换角落模块"
+
+msgid "Show Apps on the right, Trash on the left"
+msgstr "“显示应用”在右侧，回收站在左侧"
+
+msgid "Isolate workspaces"
+msgstr "隔离工作区"
+
+msgid "Show dots and highlight only for windows on the current workspace"
+msgstr "仅为当前工作区的窗口显示圆点和高亮"
+
+msgid "Show network locations"
+msgstr "显示网络位置"
+
+msgid "Show SMB and other network drives in the disks module"
+msgstr "在磁盘模块中显示 SMB 和其他网络驱动器"
+
+msgid "Empty Trash"
+msgstr "清空回收站"
+
+msgid "Could not empty the trash"
+msgstr "无法清空回收站"
+
+msgid "Panel mode"
+msgstr "面板模式"
+
+msgid "Merge the modules into a single edge-to-edge panel"
+msgstr "将模块合并为一个贯通屏幕两侧的面板"
+
+msgid "Narrow the Access Point"
+msgstr "收窄访问点"
+
+msgid "Larger icons with less padding around them"
+msgstr "图标更大，周围留白更少"
+
+msgid "Switch Between Workspaces"
+msgstr "切换工作区"
+
+msgid "Scroll over the dock to change workspace"
+msgstr "在 Dock 上滚动以切换工作区"
+
+msgid "Appearance"
+msgstr "外观"
+
+msgid "Behavior"
+msgstr "行为"
+
+msgid "Close Window"
+msgstr "关闭窗口"
+
+msgid "Multiple Displays"
+msgstr "多显示器"
+
+msgid "Show the Access Point on"
+msgstr "访问点显示位置"
+
+msgid "Primary display only"
+msgstr "仅主显示器"
+
+msgid "All displays"
+msgstr "所有显示器"
+
+msgid "Open with Files"
+msgstr "使用“文件”打开"
+
+msgid "Eject"
+msgstr "弹出"
+
+msgid "Properties"
+msgstr "属性"
+
+msgid "Could not eject %s"
+msgstr "无法弹出 %s"

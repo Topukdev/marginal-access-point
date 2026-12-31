@@ -1,0 +1,116 @@
+msgid ""
+msgstr ""
+"Language: de\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Marginal Access Point"
+msgstr "Marginal-Zugriffspunkt"
+
+msgid "Four independent access modules with per-module intelligent autohide."
+msgstr "Vier unabhängige Zugriffsmodule, die sich jeweils einzeln intelligent ausblenden."
+
+msgid "Background opacity"
+msgstr "Hintergrunddeckkraft"
+
+msgid "Icon size"
+msgstr "Symbolgröße"
+
+msgid "Autohide"
+msgstr "Automatisch ausblenden"
+
+msgid "Hide a module when a window overlaps it"
+msgstr "Ein Modul ausblenden, wenn ein Fenster es überlappt"
+
+msgid "Trash"
+msgstr "Papierkorb"
+
+msgid "Show Apps"
+msgstr "Anwendungen anzeigen"
+
+msgid "Pin to the Access Point"
+msgstr "An den Zugriffspunkt anheften"
+
+msgid "Unpin from the Access Point"
+msgstr "Vom Zugriffspunkt lösen"
+
+msgid "%s has been pinned to the Access Point."
+msgstr "%s wurde an den Zugriffspunkt angeheftet."
+
+msgid "%s has been unpinned from the Access Point."
+msgstr "%s wurde vom Zugriffspunkt gelöst."
+
+msgid "Swap corner modules"
+msgstr "Eckmodule vertauschen"
+
+msgid "Show Apps on the right, Trash on the left"
+msgstr "Anwendungen rechts, Papierkorb links"
+
+msgid "Isolate workspaces"
+msgstr "Arbeitsflächen isolieren"
+
+msgid "Show dots and highlight only for windows on the current workspace"
+msgstr "Punkte und Hervorhebung nur für Fenster der aktuellen Arbeitsfläche anzeigen"
+
+msgid "Show network locations"
+msgstr "Netzwerkorte anzeigen"
+
+msgid "Show SMB and other network drives in the disks module"
+msgstr "SMB- und andere Netzlaufwerke im Datenträgermodul anzeigen"
+
+msgid "Empty Trash"
+msgstr "Papierkorb leeren"
+
+msgid "Could not empty the trash"
+msgstr "Der Papierkorb konnte nicht geleert werden"
+
+msgid "Panel mode"
+msgstr "Leistenmodus"
+
+msgid "Merge the modules into a single edge-to-edge panel"
+msgstr "Module zu einer durchgehenden Leiste von Rand zu Rand zusammenführen"
+
+msgid "Narrow the Access Point"
+msgstr "Zugriffspunkt schmaler machen"
+
+msgid "Larger icons with less padding around them"
+msgstr "Größere Symbole mit weniger Abstand ringsum"
+
+msgid "Switch Between Workspaces"
+msgstr "Zwischen Arbeitsflächen wechseln"
+
+msgid "Scroll over the dock to change workspace"
+msgstr "Über dem Dock scrollen, um die Arbeitsfläche zu wechseln"
+
+msgid "Appearance"
+msgstr "Erscheinungsbild"
+
+msgid "Behavior"
+msgstr "Verhalten"
+
+msgid "Close Window"
+msgstr "Fenster schließen"
+
+msgid "Multiple Displays"
+msgstr "Mehrere Bildschirme"
+
+msgid "Show the Access Point on"
+msgstr "Zugriffspunkt anzeigen auf"
+
+msgid "Primary display only"
+msgstr "Nur Hauptbildschirm"
+
+msgid "All displays"
+msgstr "Alle Bildschirme"
+
+msgid "Open with Files"
+msgstr "Mit »Dateien« öffnen"
+
+msgid "Eject"
+msgstr "Auswerfen"
+
+msgid "Properties"
+msgstr "Eigenschaften"
+
+msgid "Could not eject %s"
+msgstr "%s konnte nicht ausgeworfen werden"

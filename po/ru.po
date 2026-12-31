@@ -1,0 +1,116 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Marginal Access Point"
+msgstr "Точка доступа Marginal"
+
+msgid "Four independent access modules with per-module intelligent autohide."
+msgstr "Четыре независимых модуля доступа с отдельным интеллектуальным автоскрытием."
+
+msgid "Background opacity"
+msgstr "Непрозрачность фона"
+
+msgid "Icon size"
+msgstr "Размер значков"
+
+msgid "Autohide"
+msgstr "Автоскрытие"
+
+msgid "Hide a module when a window overlaps it"
+msgstr "Скрывать модуль, когда его перекрывает окно"
+
+msgid "Trash"
+msgstr "Корзина"
+
+msgid "Show Apps"
+msgstr "Показать приложения"
+
+msgid "Pin to the Access Point"
+msgstr "Закрепить в точке доступа"
+
+msgid "Unpin from the Access Point"
+msgstr "Открепить от точки доступа"
+
+msgid "%s has been pinned to the Access Point."
+msgstr "Приложение «%s» закреплено в точке доступа."
+
+msgid "%s has been unpinned from the Access Point."
+msgstr "Приложение «%s» откреплено от точки доступа."
+
+msgid "Swap corner modules"
+msgstr "Поменять местами угловые модули"
+
+msgid "Show Apps on the right, Trash on the left"
+msgstr "Приложения справа, корзина слева"
+
+msgid "Isolate workspaces"
+msgstr "Разделять рабочие столы"
+
+msgid "Show dots and highlight only for windows on the current workspace"
+msgstr "Показывать точки и подсветку только для окон текущего рабочего стола"
+
+msgid "Show network locations"
+msgstr "Показывать сетевые расположения"
+
+msgid "Show SMB and other network drives in the disks module"
+msgstr "Показывать SMB и другие сетевые диски в модуле дисков"
+
+msgid "Empty Trash"
+msgstr "Очистить корзину"
+
+msgid "Could not empty the trash"
+msgstr "Не удалось очистить корзину"
+
+msgid "Panel mode"
+msgstr "Режим панели"
+
+msgid "Merge the modules into a single edge-to-edge panel"
+msgstr "Объединить модули в одну панель во всю ширину экрана"
+
+msgid "Narrow the Access Point"
+msgstr "Сузить точку доступа"
+
+msgid "Larger icons with less padding around them"
+msgstr "Более крупные значки с меньшими отступами"
+
+msgid "Switch Between Workspaces"
+msgstr "Переключение между рабочими столами"
+
+msgid "Scroll over the dock to change workspace"
+msgstr "Прокручивайте над доком, чтобы сменить рабочий стол"
+
+msgid "Appearance"
+msgstr "Внешний вид"
+
+msgid "Behavior"
+msgstr "Поведение"
+
+msgid "Close Window"
+msgstr "Закрыть окно"
+
+msgid "Multiple Displays"
+msgstr "Несколько дисплеев"
+
+msgid "Show the Access Point on"
+msgstr "Где показывать точку доступа"
+
+msgid "Primary display only"
+msgstr "Только основной дисплей"
+
+msgid "All displays"
+msgstr "Все дисплеи"
+
+msgid "Open with Files"
+msgstr "Открыть в «Файлах»"
+
+msgid "Eject"
+msgstr "Извлечь"
+
+msgid "Properties"
+msgstr "Свойства"
+
+msgid "Could not eject %s"
+msgstr "Не удалось извлечь «%s»"
