@@ -5,7 +5,7 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
 msgid "Marginal Access Point"
-msgstr "Точка доступа Marginal"
+msgstr "Точка Доступа Marginal"
 
 msgid "Four independent access modules with per-module intelligent autohide."
 msgstr "Четыре независимых модуля доступа с отдельным интеллектуальным автоскрытием."
@@ -26,16 +26,16 @@ msgid "Show Apps"
 msgstr "Показать приложения"
 
 msgid "Pin to the Access Point"
-msgstr "Закрепить в точке доступа"
+msgstr "Закрепить в Точке Доступа"
 
 msgid "Unpin from the Access Point"
-msgstr "Открепить от точки доступа"
+msgstr "Открепить от Точки Доступа"
 
 msgid "%s has been pinned to the Access Point."
-msgstr "Приложение «%s» закреплено в точке доступа."
+msgstr "Приложение «%s» закреплено в Точке Доступа."
 
 msgid "%s has been unpinned from the Access Point."
-msgstr "Приложение «%s» откреплено от точки доступа."
+msgstr "Приложение «%s» откреплено от Точки Доступа."
 
 msgid "Swap corner modules"
 msgstr "Поменять местами угловые модули"
@@ -56,7 +56,7 @@ msgid "Panel mode"
 msgstr "Режим панели"
 
 msgid "Narrow the Access Point"
-msgstr "Сузить точку доступа"
+msgstr "Сузить Точку Доступа"
 
 msgid "Switch Between Workspaces"
 msgstr "Переключение между рабочими столами"
@@ -74,7 +74,7 @@ msgid "Multiple Displays"
 msgstr "Несколько дисплеев"
 
 msgid "Show the Access Point on"
-msgstr "Где показывать точку доступа"
+msgstr "Где показывать Точку Доступа"
 
 msgid "Primary display only"
 msgstr "Только основной дисплей"

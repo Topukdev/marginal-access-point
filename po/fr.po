@@ -5,7 +5,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
 msgid "Marginal Access Point"
-msgstr "Point d’accès Marginal"
+msgstr "Point d’Accès Marginal"
 
 msgid "Four independent access modules with per-module intelligent autohide."
 msgstr "Quatre modules d’accès indépendants, chacun avec masquage automatique intelligent."
@@ -26,16 +26,16 @@ msgid "Show Apps"
 msgstr "Afficher les applications"
 
 msgid "Pin to the Access Point"
-msgstr "Épingler au point d’accès"
+msgstr "Épingler au Point d’Accès"
 
 msgid "Unpin from the Access Point"
-msgstr "Détacher du point d’accès"
+msgstr "Détacher du Point d’Accès"
 
 msgid "%s has been pinned to the Access Point."
-msgstr "%s a été épinglé au point d’accès."
+msgstr "%s a été épinglé au Point d’Accès."
 
 msgid "%s has been unpinned from the Access Point."
-msgstr "%s a été détaché du point d’accès."
+msgstr "%s a été détaché du Point d’Accès."
 
 msgid "Swap corner modules"
 msgstr "Échanger les modules des coins"
@@ -56,7 +56,7 @@ msgid "Panel mode"
 msgstr "Mode panneau"
 
 msgid "Narrow the Access Point"
-msgstr "Affiner le point d’accès"
+msgstr "Affiner le Point d’Accès"
 
 msgid "Switch Between Workspaces"
 msgstr "Changer d’espace de travail"
@@ -74,7 +74,7 @@ msgid "Multiple Displays"
 msgstr "Écrans multiples"
 
 msgid "Show the Access Point on"
-msgstr "Afficher le point d’accès sur"
+msgstr "Afficher le Point d’Accès sur"
 
 msgid "Primary display only"
 msgstr "Écran principal uniquement"
