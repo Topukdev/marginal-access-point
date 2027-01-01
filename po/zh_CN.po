@@ -19,9 +19,6 @@ msgstr "图标大小"
 msgid "Autohide"
 msgstr "自动隐藏"
 
-msgid "Hide a module when a window overlaps it"
-msgstr "当窗口遮挡模块时将其隐藏"
-
 msgid "Trash"
 msgstr "回收站"
 
@@ -43,20 +40,11 @@ msgstr "%s 已从访问点取消固定。"
 msgid "Swap corner modules"
 msgstr "交换角落模块"
 
-msgid "Show Apps on the right, Trash on the left"
-msgstr "“显示应用”在右侧，回收站在左侧"
-
 msgid "Isolate workspaces"
 msgstr "隔离工作区"
 
-msgid "Show dots and highlight only for windows on the current workspace"
-msgstr "仅为当前工作区的窗口显示圆点和高亮"
-
 msgid "Show network locations"
 msgstr "显示网络位置"
-
-msgid "Show SMB and other network drives in the disks module"
-msgstr "在磁盘模块中显示 SMB 和其他网络驱动器"
 
 msgid "Empty Trash"
 msgstr "清空回收站"
@@ -67,20 +55,11 @@ msgstr "无法清空回收站"
 msgid "Panel mode"
 msgstr "面板模式"
 
-msgid "Merge the modules into a single edge-to-edge panel"
-msgstr "将模块合并为一个贯通屏幕两侧的面板"
-
 msgid "Narrow the Access Point"
 msgstr "收窄访问点"
 
-msgid "Larger icons with less padding around them"
-msgstr "图标更大，周围留白更少"
-
 msgid "Switch Between Workspaces"
 msgstr "切换工作区"
-
-msgid "Scroll over the dock to change workspace"
-msgstr "在 Dock 上滚动以切换工作区"
 
 msgid "Appearance"
 msgstr "外观"

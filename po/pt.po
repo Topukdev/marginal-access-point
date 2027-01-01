@@ -19,9 +19,6 @@ msgstr "Tamanho dos ícones"
 msgid "Autohide"
 msgstr "Ocultar automaticamente"
 
-msgid "Hide a module when a window overlaps it"
-msgstr "Ocultar um módulo quando uma janela o sobrepõe"
-
 msgid "Trash"
 msgstr "Lixo"
 
@@ -43,20 +40,11 @@ msgstr "%s foi desafixado do ponto de acesso."
 msgid "Swap corner modules"
 msgstr "Trocar os módulos dos cantos"
 
-msgid "Show Apps on the right, Trash on the left"
-msgstr "Aplicações à direita, lixo à esquerda"
-
 msgid "Isolate workspaces"
 msgstr "Isolar áreas de trabalho"
 
-msgid "Show dots and highlight only for windows on the current workspace"
-msgstr "Mostrar pontos e realce apenas para janelas da área de trabalho atual"
-
 msgid "Show network locations"
 msgstr "Mostrar localizações de rede"
-
-msgid "Show SMB and other network drives in the disks module"
-msgstr "Mostrar unidades SMB e outras unidades de rede no módulo de discos"
 
 msgid "Empty Trash"
 msgstr "Esvaziar o lixo"
@@ -67,20 +55,11 @@ msgstr "Não foi possível esvaziar o lixo"
 msgid "Panel mode"
 msgstr "Modo de painel"
 
-msgid "Merge the modules into a single edge-to-edge panel"
-msgstr "Unir os módulos num único painel de margem a margem"
-
 msgid "Narrow the Access Point"
 msgstr "Estreitar o ponto de acesso"
 
-msgid "Larger icons with less padding around them"
-msgstr "Ícones maiores com menos espaço à volta"
-
 msgid "Switch Between Workspaces"
 msgstr "Alternar entre áreas de trabalho"
-
-msgid "Scroll over the dock to change workspace"
-msgstr "Deslocar sobre a doca para mudar de área de trabalho"
 
 msgid "Appearance"
 msgstr "Aparência"

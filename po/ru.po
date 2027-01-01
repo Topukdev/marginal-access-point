@@ -19,9 +19,6 @@ msgstr "Размер значков"
 msgid "Autohide"
 msgstr "Автоскрытие"
 
-msgid "Hide a module when a window overlaps it"
-msgstr "Скрывать модуль, когда его перекрывает окно"
-
 msgid "Trash"
 msgstr "Корзина"
 
@@ -43,20 +40,11 @@ msgstr "Приложение «%s» откреплено от точки дос�
 msgid "Swap corner modules"
 msgstr "Поменять местами угловые модули"
 
-msgid "Show Apps on the right, Trash on the left"
-msgstr "Приложения справа, корзина слева"
-
 msgid "Isolate workspaces"
 msgstr "Разделять рабочие столы"
 
-msgid "Show dots and highlight only for windows on the current workspace"
-msgstr "Показывать точки и подсветку только для окон текущего рабочего стола"
-
 msgid "Show network locations"
 msgstr "Показывать сетевые расположения"
-
-msgid "Show SMB and other network drives in the disks module"
-msgstr "Показывать SMB и другие сетевые диски в модуле дисков"
 
 msgid "Empty Trash"
 msgstr "Очистить корзину"
@@ -67,20 +55,11 @@ msgstr "Не удалось очистить корзину"
 msgid "Panel mode"
 msgstr "Режим панели"
 
-msgid "Merge the modules into a single edge-to-edge panel"
-msgstr "Объединить модули в одну панель во всю ширину экрана"
-
 msgid "Narrow the Access Point"
 msgstr "Сузить точку доступа"
 
-msgid "Larger icons with less padding around them"
-msgstr "Более крупные значки с меньшими отступами"
-
 msgid "Switch Between Workspaces"
 msgstr "Переключение между рабочими столами"
-
-msgid "Scroll over the dock to change workspace"
-msgstr "Прокручивайте над доком, чтобы сменить рабочий стол"
 
 msgid "Appearance"
 msgstr "Внешний вид"

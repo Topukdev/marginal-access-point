@@ -19,9 +19,6 @@ msgstr "Symbolgröße"
 msgid "Autohide"
 msgstr "Automatisch ausblenden"
 
-msgid "Hide a module when a window overlaps it"
-msgstr "Ein Modul ausblenden, wenn ein Fenster es überlappt"
-
 msgid "Trash"
 msgstr "Papierkorb"
 
@@ -43,20 +40,11 @@ msgstr "%s wurde vom Zugriffspunkt gelöst."
 msgid "Swap corner modules"
 msgstr "Eckmodule vertauschen"
 
-msgid "Show Apps on the right, Trash on the left"
-msgstr "Anwendungen rechts, Papierkorb links"
-
 msgid "Isolate workspaces"
 msgstr "Arbeitsflächen isolieren"
 
-msgid "Show dots and highlight only for windows on the current workspace"
-msgstr "Punkte und Hervorhebung nur für Fenster der aktuellen Arbeitsfläche anzeigen"
-
 msgid "Show network locations"
 msgstr "Netzwerkorte anzeigen"
-
-msgid "Show SMB and other network drives in the disks module"
-msgstr "SMB- und andere Netzlaufwerke im Datenträgermodul anzeigen"
 
 msgid "Empty Trash"
 msgstr "Papierkorb leeren"
@@ -67,20 +55,11 @@ msgstr "Der Papierkorb konnte nicht geleert werden"
 msgid "Panel mode"
 msgstr "Leistenmodus"
 
-msgid "Merge the modules into a single edge-to-edge panel"
-msgstr "Module zu einer durchgehenden Leiste von Rand zu Rand zusammenführen"
-
 msgid "Narrow the Access Point"
 msgstr "Zugriffspunkt schmaler machen"
 
-msgid "Larger icons with less padding around them"
-msgstr "Größere Symbole mit weniger Abstand ringsum"
-
 msgid "Switch Between Workspaces"
 msgstr "Zwischen Arbeitsflächen wechseln"
-
-msgid "Scroll over the dock to change workspace"
-msgstr "Über dem Dock scrollen, um die Arbeitsfläche zu wechseln"
 
 msgid "Appearance"
 msgstr "Erscheinungsbild"

@@ -18,9 +18,6 @@ msgstr "Simge boyutu"
 msgid "Autohide"
 msgstr "Otomatik gizleme"
 
-msgid "Hide a module when a window overlaps it"
-msgstr "Bir pencere üzerine geldiğinde modülü gizle"
-
 msgid "Trash"
 msgstr "Çöp Kutusu"
 
@@ -42,22 +39,11 @@ msgstr "%s Erişim Noktası'ndan kaldırıldı."
 msgid "Swap corner modules"
 msgstr "Köşe modüllerinin yerini değiştir"
 
-msgid "Show Apps on the right, Trash on the left"
-msgstr "Uygulamaları Göster sağda, Çöp Kutusu solda"
-
 msgid "Isolate workspaces"
 msgstr "Çalışma alanlarını ayır"
 
-msgid "Show dots and highlight only for windows on the current workspace"
-msgstr "Noktaları ve vurguyu yalnızca geçerli çalışma alanındaki pencereler için göster"
-
 msgid "Show network locations"
 msgstr "Ağ bölümlerini göster"
-
-msgid "Show SMB and other network drives in the disks module"
-msgstr "SMB ve diğer ağ sürücülerini disk modülünde göster"
-msgid "Empty Trash"
-msgstr "Çöp Kutusunu Boşalt"
 
 msgid "Could not empty the trash"
 msgstr "Çöp kutusu boşaltılamadı"
@@ -65,21 +51,12 @@ msgstr "Çöp kutusu boşaltılamadı"
 msgid "Panel mode"
 msgstr "Panel modu"
 
-msgid "Merge the modules into a single edge-to-edge panel"
-msgstr "Modülleri ekran kenarlarına bitişik tek bir panelde birleştir"
-
 
 msgid "Narrow the Access Point"
 msgstr "Erişim Noktası'nı Daralt"
 
-msgid "Larger icons with less padding around them"
-msgstr "Daha iri simgeler, çevrelerinde daha az boşluk"
-
 msgid "Switch Between Workspaces"
 msgstr "Çalışma Alanları Arasında Geçiş Yap"
-
-msgid "Scroll over the dock to change workspace"
-msgstr "Çalışma alanını değiştirmek için dock üstünde kaydır"
 
 msgid "Appearance"
 msgstr "Görünüm"
