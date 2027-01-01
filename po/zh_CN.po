@@ -93,3 +93,12 @@ msgstr "属性"
 
 msgid "Could not eject %s"
 msgstr "无法弹出 %s"
+
+msgid "Apps"
+msgstr "应用"
+
+msgid "Disks"
+msgstr "磁盘"
+
+msgid "Panel"
+msgstr "面板"

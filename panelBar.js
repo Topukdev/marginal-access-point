@@ -12,6 +12,8 @@ export class PanelBar {
         this.modules = [];
         this._separators = [];
         this.hidden = false;
+        this._opacity = 1;
+        this._highlightSource = 0;
         this._autohide = true;
         this._checkSource = 0;
         this._pressure = false;
@@ -30,10 +32,64 @@ export class PanelBar {
 
     apply(opacity, autohide) {
         this._autohide = autohide;
-        this.actor.style =
-            `background-color: rgba(24, 24, 28, ${opacity.toFixed(2)});` +
-            `border-top: 1px solid rgba(255, 255, 255, ${(0.12 * opacity).toFixed(2)});`;
+        this._opacity = opacity;
+        this._updateStyle();
         this.scheduleCheck();
+    }
+
+    _updateStyle() {
+        const opacity = this._opacity;
+        this.actor.style = this._highlightSource
+            ? `background-color: rgba(70, 70, 80, ${opacity.toFixed(2)});` +
+                'border: 2px solid -st-accent-color;'
+            : `background-color: rgba(24, 24, 28, ${opacity.toFixed(2)});` +
+                `border-top: 1px solid rgba(255, 255, 255, ${(0.12 * opacity).toFixed(2)});`;
+    }
+
+    // Soldan sağa bütün modüllerin odaklanabilir düğmeleri
+    _buttons() {
+        const collect = actor => {
+            if (!actor.visible)
+                return [];
+            if (actor.can_focus && actor.has_style_class_name?.('modular-dock-item'))
+                return [actor];
+            return actor.get_children().flatMap(collect);
+        };
+        return this.modules.filter(m => !m.empty)
+            .sort((a, b) => a.actor.x - b.actor.x)
+            .flatMap(m => collect(m.box));
+    }
+
+    moveFocus(step) {
+        const buttons = this._buttons();
+        const index = buttons.indexOf(global.stage.key_focus);
+        buttons.at((index + step) % buttons.length)?.grab_key_focus();
+    }
+
+    // Ctrl+Alt+Tab: gizli panel odakla birlikte belirir, görünür olan vurgulanır
+    focusFromKeyboard() {
+        const visible = !this.hidden;
+        this._buttons()[0]?.grab_key_focus();
+        if (visible)
+            this._highlight();
+        this.scheduleCheck();
+    }
+
+    _highlight() {
+        this._clearHighlight();
+        this._highlightSource = GLib.timeout_add_seconds(GLib.PRIORITY_DEFAULT, 2, () => {
+            this._highlightSource = 0;
+            this._updateStyle();
+            return GLib.SOURCE_REMOVE;
+        });
+        this._updateStyle();
+    }
+
+    _clearHighlight() {
+        if (this._highlightSource) {
+            GLib.source_remove(this._highlightSource);
+            this._highlightSource = 0;
+        }
     }
 
     place(monitor, height) {
@@ -88,7 +144,8 @@ export class PanelBar {
         const hovered = (this.actor.hover || this.modules.some(m => m.actor.hover)) &&
             (!this.hidden || this._pushed || !this._pressure);
         this._pushed = false;
-        const busy = hovered || this.modules.some(m => m._openMenus.size > 0);
+        const busy = hovered ||
+            this.modules.some(m => m._openMenus.size > 0 || m.hasKeyFocus);
         const hidden = this._autohide && !inOverview && !busy &&
             isCovered(this._rect);
 
@@ -108,6 +165,7 @@ export class PanelBar {
 
     destroy() {
         this._disabled = true;
+        this._clearHighlight();
         this._edge.destroy();
         if (this._checkSource) {
             GLib.source_remove(this._checkSource);

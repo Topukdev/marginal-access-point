@@ -93,3 +93,12 @@ msgstr "Eigenschaften"
 
 msgid "Could not eject %s"
 msgstr "%s konnte nicht ausgeworfen werden"
+
+msgid "Apps"
+msgstr "Apps"
+
+msgid "Disks"
+msgstr "Laufwerke"
+
+msgid "Panel"
+msgstr "Leiste"

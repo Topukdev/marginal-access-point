@@ -10,6 +10,8 @@ export const HIDE_DURATION = 180;
 export const REVEAL_STRIP = 3;
 const BOTTOM_MARGIN = 18;
 const NARROW_BOTTOM_MARGIN = 10;
+// Klavyeyle seçilen görünür modülün vurgulanma süresi (saniye)
+const HIGHLIGHT_SECONDS = 2;
 // Normal görünümde simge, seçili boyutun bu oranında çizilir
 const ICON_RATIO = 0.92;
 // Sembolik butonların boyutu bu orana göre hesaplanır, uygulama simgelerinden bağımsız
@@ -122,6 +124,8 @@ export class DockModule {
         this._openMenus = new Set();
         this._disabled = false;
         this._later = 0;
+        this._opacity = 1;
+        this._highlightSource = 0;
         this.padLeft = 0;
         this.padRight = 0;
         this.onResize = null;
@@ -138,6 +142,14 @@ export class DockModule {
         this._pushed = false;
 
         this.actor.connect('notify::hover', () => this.scheduleCheck());
+        global.stage.connectObject('notify::key-focus', () => this._onKeyFocus(), this);
+        // Bir pencere odak alınca klavye dock'tan çıkar
+        global.display.connectObject('notify::focus-window', () => {
+            if (this.hasKeyFocus && global.display.get_focus_window())
+                global.stage.set_key_focus(null);
+        }, this);
+        this.actor.connect('key-press-event',
+            (_actor, event) => this._onKeyPress(event.get_key_symbol()));
         // Boyut sonradan değişirse (stil uygulanınca, düğme eklenince) yeniden yerleş
         this.actor.connect('notify::width', () => this._queueResize());
         this.actor.connect('notify::height', () => this._queueResize());
@@ -242,16 +254,88 @@ export class DockModule {
 
     apply(opacity, autohide) {
         this.autohide = autohide;
+        this._opacity = opacity;
+        this._updateStyle();
+        this.scheduleCheck();
+    }
+
+    _updateStyle() {
+        const opacity = this._opacity;
+        const highlight = this._highlightSource !== 0;
         if (this.panel) {
             this.box.style = 'background-color: transparent; border-width: 0px;' +
-                `box-shadow: none; border-radius: 0px; padding: ${this.narrow ? '1px 4px' : '3px 4px'};`;
-            this.scheduleCheck();
+                'box-shadow: none; border-radius: 0px;' +
+                `padding: ${this.narrow ? '1px 4px' : '3px 4px'};`;
             return;
         }
+        const color = highlight ? '70, 70, 80' : '24, 24, 28';
+        const border = highlight
+            ? '-st-accent-color' : `rgba(255, 255, 255, ${(0.12 * opacity).toFixed(2)})`;
         this.box.style =
-            `background-color: rgba(24, 24, 28, ${opacity.toFixed(2)});` +
-            `border-color: rgba(255, 255, 255, ${(0.12 * opacity).toFixed(2)});` +
+            `background-color: rgba(${color}, ${opacity.toFixed(2)});` +
+            `border-color: ${border};` +
             `box-shadow: 0 5px 18px rgba(0, 0, 0, ${(0.3 * opacity).toFixed(2)});`;
+    }
+
+    get hasKeyFocus() {
+        const focus = global.stage.key_focus;
+        return focus !== null && this.actor.contains(focus);
+    }
+
+    // Ctrl+Alt+Tab: gizli modül odakla birlikte belirir, görünür olan vurgulanır
+    focusFromKeyboard() {
+        const visible = !this._hidden;
+        this.box.navigate_focus(null, St.DirectionType.TAB_FORWARD, false);
+        if (visible)
+            this._highlight();
+        this.scheduleCheck();
+    }
+
+    _highlight() {
+        this._clearHighlight();
+        this._highlightSource = GLib.timeout_add_seconds(GLib.PRIORITY_DEFAULT,
+            HIGHLIGHT_SECONDS, () => {
+                this._highlightSource = 0;
+                this._updateStyle();
+                return GLib.SOURCE_REMOVE;
+            });
+        this._updateStyle();
+    }
+
+    _clearHighlight() {
+        if (this._highlightSource) {
+            GLib.source_remove(this._highlightSource);
+            this._highlightSource = 0;
+        }
+    }
+
+    _onKeyPress(key) {
+        if (key === Clutter.KEY_Escape) {
+            global.stage.set_key_focus(null);
+            return Clutter.EVENT_STOP;
+        }
+
+        // Panel modunda oklar ve Tab modüller arasında da geçer
+        const step = {
+            [Clutter.KEY_Left]: -1,
+            [Clutter.KEY_ISO_Left_Tab]: -1,
+            [Clutter.KEY_Right]: 1,
+            [Clutter.KEY_Tab]: 1,
+        }[key];
+        if (!this.panel || !step)
+            return Clutter.EVENT_PROPAGATE;
+
+        this.panel.moveFocus(step);
+        return Clutter.EVENT_STOP;
+    }
+
+    _onKeyFocus() {
+        const focus = global.stage.key_focus;
+        // Kaydırılan şeritte odaktaki düğme görünür alana getirilir
+        if (focus && this._view && focus.get_parent() === this._strip) {
+            const {x1, x2} = focus.get_allocation_box();
+            this._view.hadjustment.clamp_page(x1, x2);
+        }
         this.scheduleCheck();
     }
 
@@ -386,7 +470,8 @@ export class DockModule {
         const hovered = this.actor.hover &&
             (!this._hidden || this._pushed || !this._pressure);
         this._pushed = false;
-        this._setHidden(covered && !hovered && this._openMenus.size === 0);
+        this._setHidden(covered && !hovered && !this.hasKeyFocus &&
+            this._openMenus.size === 0);
     }
 
     _setHidden(hidden) {
@@ -411,6 +496,9 @@ export class DockModule {
 
     disable() {
         this._disabled = true;
+        global.stage.disconnectObject(this);
+        global.display.disconnectObject(this);
+        this._clearHighlight();
         this._edge?.destroy();
         if (this._checkSource) {
             GLib.source_remove(this._checkSource);

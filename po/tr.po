@@ -90,3 +90,12 @@ msgstr "Özellikler"
 
 msgid "Could not eject %s"
 msgstr "%s çıkartılamadı"
+
+msgid "Apps"
+msgstr "Uygulamalar"
+
+msgid "Disks"
+msgstr "Diskler"
+
+msgid "Panel"
+msgstr "Panel"

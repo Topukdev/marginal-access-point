@@ -93,3 +93,12 @@ msgstr "Свойства"
 
 msgid "Could not eject %s"
 msgstr "Не удалось извлечь «%s»"
+
+msgid "Apps"
+msgstr "Приложения"
+
+msgid "Disks"
+msgstr "Диски"
+
+msgid "Panel"
+msgstr "Панель"

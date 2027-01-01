@@ -124,6 +124,7 @@ export default class ModularDockExtension extends Extension {
         this._docks = this._monitorIndices().map(index => this._buildDock(index, size));
         this._lastScroll = 0;
         this._applySettings();
+        this._addFocusGroups(this._docks[0]);
         for (const dock of this._docks) {
             for (const module of dock.modules)
                 module.enable();
@@ -164,6 +165,32 @@ export default class ModularDockExtension extends Extension {
             this._trackWindow(actor.meta_window, check);
 
         this._relayout();
+    }
+
+    // Modüller ya da panel Ctrl+Alt+Tab listesine eklenir; yok edilen yok edilince kendiliğinden çıkar.
+    // Liste yinelenmesin diye yalnızca ilk dock eklenir
+    _addFocusGroups(dock) {
+        if (!dock)
+            return;
+
+        // Panel modunda tek seçenek: panelin tamamı
+        const {panel} = dock;
+        if (panel) {
+            Main.ctrlAltTabManager.addGroup(panel.actor, _('Panel'), 'user-desktop-symbolic',
+                {focusCallback: () => panel.focusFromKeyboard()});
+            return;
+        }
+
+        const groups = [
+            [dock.showApps, _('Show Apps'), 'view-app-grid-symbolic'],
+            [dock.apps, _('Apps'), 'application-x-executable-symbolic'],
+            [dock.storage, _('Disks'), 'drive-harddisk-symbolic'],
+            [dock.trash, _('Trash'), 'user-trash-symbolic'],
+        ];
+        for (const [module, name, icon] of groups) {
+            Main.ctrlAltTabManager.addGroup(module.actor, name, icon,
+                {focusCallback: () => module.focusFromKeyboard()});
+        }
     }
 
     // Bir ekranın dock'u: dört modül, varsa panel ve yer ayıran şerit
