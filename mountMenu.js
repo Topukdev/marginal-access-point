@@ -107,15 +107,13 @@ export function attachMountMenu(button, mount, module) {
     let manager = null;
     let ejectItem = null;
     let propertiesItem = null;
-    let separator = null;
 
     const open = () => {
         if (!menu) {
             menu = new PopupMenu.PopupMenu(button, 0.5, St.Side.BOTTOM);
             menu.addAction(_('Open with Files'), () => openWithFiles(mount));
             ejectItem = menu.addAction(_('Eject'), () => eject(mount));
-            separator = new PopupMenu.PopupSeparatorMenuItem();
-            menu.addMenuItem(separator);
+            menu.addMenuItem(new PopupMenu.PopupSeparatorMenuItem());
             propertiesItem = menu.addAction(_('Properties'),
                 () => openProperties(blockDevice(mount)));
             menu.connect('open-state-changed', (_menu, isOpen) => {
@@ -131,11 +129,10 @@ export function attachMountMenu(button, mount, module) {
         }
 
         ejectItem.setSensitive(mount.can_eject() || mount.can_unmount());
-        // Disks'in açamayacağı bölümlerde seçenek ayracıyla birlikte kalkar
-        const hasProperties = GLib.find_program_in_path('gnome-disks') !== null &&
-            blockDevice(mount) !== null;
-        separator.visible = hasProperties;
-        propertiesItem.visible = hasProperties;
+        // Disks'in açamayacağı bölümlerde seçenek görünür ama tıklanamaz
+        propertiesItem.setSensitive(
+            GLib.find_program_in_path('gnome-disks') !== null &&
+            blockDevice(mount) !== null);
         button.hideTooltip();
         menu.open(BoxPointer.PopupAnimation.FULL);
     };
